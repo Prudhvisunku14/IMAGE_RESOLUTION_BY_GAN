@@ -2,6 +2,8 @@
 
 A Deep Learning Approach to 4× Image Upscaling Using SRCNN and SRGAN
 
+
+**[🌐 Image Super-Resolution Using CNN & GAN – Interactive Project Report](https://prudhvisunku14.github.io/IMAGE_RESOLUTION_BY_GAN/CNN_SRGAN_Interactive_Project_Report%20%282%29.html)**
 ## 1. Project Overview
 
 Image Super-Resolution (SR) is a computer vision task that reconstructs a high-resolution (HR) image from a low-resolution (LR) input image.
